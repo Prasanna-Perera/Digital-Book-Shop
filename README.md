@@ -2,7 +2,7 @@
 
 A multi-page web application for a **Digital Book Shop** (`2026.06.18 (group)`), featuring pages for home browsing, school books, ordering, customer reviews, and contact details along with custom visual assets (`Assets/ img`).
 
----
+----
 
 ## ✨ Pages & Features
 
